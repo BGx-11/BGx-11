@@ -1,107 +1,115 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 200" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 230" width="100%" height="100%">
   <defs>
-    <!-- Subtle Dot Grid -->
-    <pattern id="light-dot-grid-pro" width="20" height="20" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="rgba(0, 0, 0, 0.08)" />
-    </pattern>
+    <!-- Warm Paper Linen Gradient (Matches Portfolio #e9e8e3) -->
+    <linearGradient id="bg-grad-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2f1ec" />
+      <stop offset="50%" stop-color="#e9e8e3" />
+      <stop offset="100%" stop-color="#dfded8" />
+    </linearGradient>
 
-    <!-- Radial Mask to gently fade grid to edges -->
-    <radialGradient id="radial-mask-light" cx="50%" cy="50%" r="55%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
-      <stop offset="70%" stop-color="#ffffff" stop-opacity="0.8" />
+    <!-- Top Hairline Specular Highlight -->
+    <linearGradient id="edge-highlight-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="25%" stop-color="#ffffff" stop-opacity="0.75" />
+      <stop offset="75%" stop-color="#ffffff" stop-opacity="0.75" />
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
-    </radialGradient>
-    <mask id="grid-mask-l-pro">
-      <rect width="100%" height="100%" fill="url(#radial-mask-light)" />
-    </mask>
+    </linearGradient>
 
     <style>
-      .mono {
-        font-family: ui-monospace, 'SF Mono', 'JetBrains Mono', 'Fira Code', Menlo, Consolas, monospace;
-      }
       .sans {
-        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif;
+        font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif;
       }
-      @keyframes pulse-live-light {
+      .mono {
+        font-family: 'DM Mono', ui-monospace, 'SF Mono', Menlo, Monaco, Consolas, monospace;
+        letter-spacing: 0.08em;
+      }
+      .serif {
+        font-family: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+        font-style: italic;
+      }
+      @keyframes pulse-dot-light {
         0%, 100% { opacity: 1; transform: scale(1); }
         50% { opacity: 0.35; transform: scale(0.85); }
       }
-      .dot-glow-l {
-        animation: pulse-live-light 2.4s ease-in-out infinite;
-        transform-origin: 36px 34px;
+      .dot-glow-light {
+        animation: pulse-dot-light 2.4s ease-in-out infinite;
+        transform-origin: 34px 33px;
       }
-
-      /* Responsive rules for mobile screens */
       @media (max-width: 640px) {
         .hide-mobile { display: none; }
-        .mobile-expand { font-size: 38px; }
-        .mobile-desc { font-size: 16px; }
+        .mobile-title { font-size: 28px; }
       }
     </style>
   </defs>
 
-  <!-- Clean Base Canvas -->
-  <rect width="960" height="200" rx="10" fill="#ffffff" stroke="rgba(0, 0, 0, 0.08)" stroke-width="1" />
-  
-  <!-- Dissolving Dot Matrix -->
-  <rect width="960" height="200" rx="10" fill="url(#light-dot-grid-pro)" mask="url(#grid-mask-l-pro)" />
+  <!-- Base Card Surface -->
+  <rect width="960" height="230" rx="10" fill="url(#bg-grad-light)" stroke="rgba(23, 23, 21, 0.15)" stroke-width="1" />
+  <line x1="20" y1="1" x2="940" y2="1" stroke="url(#edge-highlight-light)" stroke-width="1.2" />
 
   <!-- Top Telemetry Header -->
-  <g class="mono" font-size="11" fill="#64748b">
-    <circle cx="36" cy="34" r="3.5" fill="#10b981" class="dot-glow-l" />
-    <text x="48" y="38" font-weight="600" fill="#0f172a">BGx</text>
-    <text x="80" y="38" fill="#94a3b8">/</text>
-    <text x="94" y="38" fill="#475569">Devansh Agarwal</text>
-    <text x="236" y="38" fill="#94a3b8">|</text>
-    <text x="250" y="38" fill="#64748b">Systems Architecture &amp; Security Research</text>
+  <g class="mono" font-size="10.5">
+    <!-- Signature Muted Olive/Sage Dot from Portfolio -->
+    <circle cx="34" cy="33" r="6" fill="#6d8165" fill-opacity="0.18" />
+    <circle cx="34" cy="33" r="3" fill="#6d8165" class="dot-glow-light" />
 
-    <!-- Geographic Coordinates (Hidden on narrow mobile) -->
-    <text x="924" y="38" text-anchor="end" fill="#94a3b8" class="hide-mobile">26.20&#176; N, 92.93&#176; E [UTC+5:30]</text>
+    <!-- Brandmark with Serif Italic 'x' and Raised '®' -->
+    <text x="46" y="37" class="sans" font-weight="900" font-size="13" fill="#171715" letter-spacing="-0.04em">BG<tspan class="serif">x</tspan><tspan class="mono" font-size="8" dy="-5" font-weight="400">®</tspan></text>
+    
+    <text x="86" y="37" fill="#898981">/</text>
+    <text x="98" y="37" fill="#55554f" font-weight="500">DEVANSH AGARWAL</text>
+    <text x="242" y="37" fill="#898981" class="hide-mobile">|</text>
+    <text x="256" y="37" fill="#65655e" class="hide-mobile">INDEPENDENTLY CURIOUS / EST. 2011</text>
+
+    <!-- Location -->
+    <text x="926" y="37" text-anchor="end" fill="#65655e" class="hide-mobile">TINSUKIA, ASSAM, IN  [UTC+5:30]</text>
   </g>
 
-  <!-- Subtle Horizontal Divider -->
-  <line x1="36" y1="52" x2="924" y2="52" stroke="rgba(0, 0, 0, 0.06)" stroke-width="1" />
+  <!-- Divider -->
+  <line x1="34" y1="52" x2="926" y2="52" stroke="rgba(23, 23, 21, 0.11)" stroke-width="1" />
 
-  <!-- Main Hero Content -->
-  <g transform="translate(36, 110)">
-    <text x="0" y="0" class="sans mobile-expand" font-size="34" font-weight="700" fill="#0f172a" letter-spacing="-0.8">
-      Devansh Agarwal
+  <!-- Hero Body -->
+  <g transform="translate(34, 82)">
+    <text x="0" y="0" class="mono" font-size="10.5" fill="#65655e" letter-spacing="0.1em">
+      HELLO, I'M DEVANSH AGARWAL <tspan fill="#171715">✳</tspan>
     </text>
-    <text x="320" y="-3" class="mono" font-size="12" font-weight="600" fill="#64748b" letter-spacing="1">
-      // BGx
+    <text x="0" y="38" class="sans mobile-title" font-size="34" font-weight="800" fill="#171715" letter-spacing="-0.04em">
+      I MAKE THINGS MOVE<tspan class="serif" font-weight="400" fill="#898981">.</tspan>
     </text>
-    <text x="0" y="30" class="sans mobile-desc" font-size="14" fill="#475569" font-weight="400">
-      Building privacy-preserving software, zero-knowledge protocols, and native systems.
+    <text x="0" y="68" class="sans" font-size="13.5" font-weight="600" fill="#171715">
+      Curious by default. Builder by instinct.
+    </text>
+    <text x="0" y="88" class="sans" font-size="12.5" font-weight="400" fill="#55554f">
+      Systems &amp; security developer from Assam. Building privacy-minded software, browser tools and creative technology.
     </text>
   </g>
 
-  <!-- Bottom Spec Chips -->
-  <g transform="translate(36, 172)" class="mono" font-size="10.5">
-    <!-- Chip 1: Rust -->
-    <rect x="0" y="-14" width="62" height="20" rx="4" fill="rgba(0, 0, 0, 0.03)" stroke="rgba(0, 0, 0, 0.07)" />
-    <text x="31" y="0" fill="#334155" text-anchor="middle" font-weight="500">RUST</text>
+  <!-- Bottom Spec Chips & Link -->
+  <g transform="translate(34, 204)" class="mono" font-size="10">
+    <!-- Chip 1: RUST -->
+    <rect x="0" y="-14" width="58" height="20" rx="4" fill="rgba(23, 23, 21, 0.04)" stroke="rgba(23, 23, 21, 0.12)" />
+    <text x="29" y="0" fill="#171715" text-anchor="middle" font-weight="500">RUST</text>
 
-    <!-- Chip 2: Go -->
-    <rect x="68" y="-14" width="46" height="20" rx="4" fill="rgba(0, 0, 0, 0.03)" stroke="rgba(0, 0, 0, 0.07)" />
-    <text x="91" y="0" fill="#334155" text-anchor="middle" font-weight="500">GO</text>
+    <!-- Chip 2: TYPESCRIPT -->
+    <rect x="64" y="-14" width="98" height="20" rx="4" fill="rgba(23, 23, 21, 0.04)" stroke="rgba(23, 23, 21, 0.12)" />
+    <text x="113" y="0" fill="#171715" text-anchor="middle" font-weight="500">TYPESCRIPT</text>
 
-    <!-- Chip 3: Win32 -->
-    <rect x="120" y="-14" width="66" height="20" rx="4" fill="rgba(0, 0, 0, 0.03)" stroke="rgba(0, 0, 0, 0.07)" />
-    <text x="153" y="0" fill="#334155" text-anchor="middle" font-weight="500">WIN32</text>
+    <!-- Chip 3: GO -->
+    <rect x="168" y="-14" width="44" height="20" rx="4" fill="rgba(23, 23, 21, 0.04)" stroke="rgba(23, 23, 21, 0.12)" />
+    <text x="190" y="0" fill="#171715" text-anchor="middle" font-weight="500">GO</text>
 
-    <!-- Chip 4: AES-256-GCM -->
-    <rect x="192" y="-14" width="94" height="20" rx="4" fill="rgba(0, 0, 0, 0.03)" stroke="rgba(0, 0, 0, 0.07)" />
-    <text x="239" y="0" fill="#334155" text-anchor="middle" font-weight="500">AES-256-GCM</text>
+    <!-- Chip 4: WEB CRYPTO -->
+    <rect x="218" y="-14" width="98" height="20" rx="4" fill="rgba(23, 23, 21, 0.04)" stroke="rgba(23, 23, 21, 0.12)" />
+    <text x="267" y="0" fill="#171715" text-anchor="middle" font-weight="500">WEB CRYPTO</text>
 
-    <!-- Chip 5: Tor SOCKS5 -->
-    <rect x="292" y="-14" width="82" height="20" rx="4" fill="rgba(0, 0, 0, 0.03)" stroke="rgba(0, 0, 0, 0.07)" class="hide-mobile" />
-    <text x="333" y="0" fill="#334155" text-anchor="middle" font-weight="500" class="hide-mobile">TOR SOCKS5</text>
+    <!-- Chip 5: TAURI -->
+    <rect x="322" y="-14" width="62" height="20" rx="4" fill="rgba(23, 23, 21, 0.04)" stroke="rgba(23, 23, 21, 0.12)" class="hide-mobile" />
+    <text x="353" y="0" fill="#171715" text-anchor="middle" font-weight="500" class="hide-mobile">TAURI</text>
 
     <!-- Chip 6: WASM DSP -->
-    <rect x="380" y="-14" width="84" height="20" rx="4" fill="rgba(0, 0, 0, 0.03)" stroke="rgba(0, 0, 0, 0.07)" class="hide-mobile" />
-    <text x="422" y="0" fill="#334155" text-anchor="middle" font-weight="500" class="hide-mobile">WASM DSP</text>
+    <rect x="390" y="-14" width="84" height="20" rx="4" fill="rgba(23, 23, 21, 0.04)" stroke="rgba(23, 23, 21, 0.12)" class="hide-mobile" />
+    <text x="432" y="0" fill="#171715" text-anchor="middle" font-weight="500" class="hide-mobile">WASM DSP</text>
 
-    <!-- Right link -->
-    <text x="888" y="0" text-anchor="end" font-weight="600" fill="#0f172a">iambgx.in &#8599;</text>
+    <!-- Portfolio Live Link -->
+    <text x="892" y="0" text-anchor="end" font-weight="600" fill="#171715">iambgx.in &#8599;</text>
   </g>
 </svg>

@@ -7,11 +7,11 @@
 </a>
 <br/><br/>
 
-<a href="https://veil.iambgx.in">
+<a href="https://cadence.iambgx.in">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-veil-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/project-veil-light.svg">
-    <img src="./assets/project-veil-dark.svg" width="49%" alt="Veil Browser">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-cadence-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/project-cadence-light.svg">
+    <img src="./assets/project-cadence-dark.svg" width="49%" alt="Cadence Audio Workstation">
   </picture>
 </a>
 <a href="https://aetherdrop.iambgx.in">
@@ -24,11 +24,11 @@
 
 <br/>
 
-<a href="https://cadence.iambgx.in">
+<a href="https://veil.iambgx.in">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-cadence-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/project-cadence-light.svg">
-    <img src="./assets/project-cadence-dark.svg" width="49%" alt="Cadence DSP">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-veil-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/project-veil-light.svg">
+    <img src="./assets/project-veil-dark.svg" width="49%" alt="Veil Browser">
   </picture>
 </a>
 <a href="https://shadowlog.iambgx.in">
@@ -41,10 +41,10 @@
 
 <br/>
 
-<a href="https://iambgx.in#work">
+<a href="https://iambgx.in#contact">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-aether-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/project-aether-light.svg">
-    <img src="./assets/project-aether-dark.svg" width="98.5%" alt="Aether Stealth Architecture">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
+    <img src="./assets/footer-dark.svg" width="98.5%" alt="Let's make something matter - Devansh Agarwal">
   </picture>
 </a>
