@@ -1,50 +1,52 @@
 <a href="https://iambgx.in">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-    <img alt="Devansh Agarwal (BGx)" src="./assets/banner-dark.svg" width="100%">
+    <img src="./assets/banner-light.svg" width="100%" alt="Devansh Agarwal · BGx · Visit my portfolio">
   </picture>
 </a>
-<br/><br/>
+
+I go by **BGx**. I’m a Class 10 student from Assam, India. I build software and study cybersecurity.
+
+I’m a jack of all trades, *master of none*. Curiosity gets me started. Consistency is the hard part.
+
+## Selected work
+
+I use TypeScript and React for the web, Go and Rust for desktop tools, and Kotlin and Flutter for mobile apps.
 
 <a href="https://cadence.iambgx.in">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/project-cadence-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/project-cadence-light.svg">
-    <img src="./assets/project-cadence-dark.svg" width="49%" alt="Cadence Audio Workstation">
+    <img src="./assets/project-cadence-light.svg" width="100%" alt="Cadence — Find the chords in a song.">
   </picture>
 </a>
+
 <a href="https://aetherdrop.iambgx.in">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/project-aetherdrop-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/project-aetherdrop-light.svg">
-    <img src="./assets/project-aetherdrop-dark.svg" width="49%" alt="AetherDrop">
+    <img src="./assets/project-aetherdrop-light.svg" width="100%" alt="AetherDrop — Share a file with an expiring link.">
   </picture>
 </a>
 
-<br/>
-
-<a href="https://veil.iambgx.in">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-veil-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/project-veil-light.svg">
-    <img src="./assets/project-veil-dark.svg" width="49%" alt="Veil Browser">
-  </picture>
-</a>
-<a href="https://shadowlog.iambgx.in">
+<a href="https://github.com/BGx-11/ShadowLog">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/project-shadowlog-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/project-shadowlog-light.svg">
-    <img src="./assets/project-shadowlog-dark.svg" width="49%" alt="ShadowLog">
+    <img src="./assets/project-shadowlog-light.svg" width="100%" alt="ShadowLog — A discontinued study of input logging on Windows and Android.">
   </picture>
 </a>
 
-<br/>
+## What I’m learning
 
-<a href="https://iambgx.in#contact">
+I’m working toward the Google Cybersecurity Professional Certificate on Coursera. So far I’ve finished *Foundations of Cybersecurity* and *Play It Safe: Manage Security Risks*.
+
+## Game of Codes
+
+I placed **third** at Anazori 15.0 in 2025. I came back in 2026 and took **first** at Anazori 16.0.
+
+<a href="mailto:hello@iambgx.in">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
-    <img src="./assets/footer-dark.svg" width="98.5%" alt="Let's make something matter - Devansh Agarwal">
+    <img src="./assets/footer-light.svg" width="100%" alt="Say hello by email">
   </picture>
 </a>
+
+[hello@iambgx.in](mailto:hello@iambgx.in) · [Portfolio](https://iambgx.in)
